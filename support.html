@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — WiggleWoo's Word Quest</title>
+  <meta name="description" content="Help and support for WiggleWoo's Word Quest, a phonics learning app for children ages 4–8 by Bottor Technologies Inc." />
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet" />
+  <style>
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Nunito', sans-serif; background: #F7F3E8; color: #243B53; overflow-x: hidden; }
+
+    :root {
+      --coral: #FF7A59;
+      --yellow: #F4C542;
+      --teal: #4CBCC3;
+      --purple: #6FA8FF;
+      --green: #7BC96F;
+      --navy: #243B53;
+      --cream: #F7F3E8;
+      --shadow: 0 8px 32px rgba(36,59,83,0.10);
+      --shadow-sm: 0 4px 16px rgba(36,59,83,0.08);
+      --radius: 24px;
+    }
+
+    h1,h2,h3 { font-family: 'Fredoka One', cursive; letter-spacing: 0.01em; line-height: 1.15; }
+    p { line-height: 1.7; }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 48px;
+      background: rgba(247,243,232,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1.5px solid rgba(255,122,89,0.10);
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Fredoka One', cursive; font-size: 1.7rem;
+      color: var(--coral); text-decoration: none;
+    }
+    .nav-logo .logo-mark {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--coral), var(--yellow));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; overflow: hidden;
+    }
+    .nav-logo .logo-mark img { width: 100%; height: 100%; object-fit: contain; border-radius: 12px; }
+    .nav-cta {
+      background: var(--coral); color: #fff;
+      padding: 10px 26px; border-radius: 50px;
+      font-weight: 800; font-size: 0.95rem; text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(255,122,89,0.35);
+    }
+    .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,122,89,0.45); }
+
+    /* ===== SHARED ===== */
+    section { padding: 96px 24px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    /* ===== LEGAL CONTENT ===== */
+    .legal-section { max-width: 760px; }
+    .legal-section h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); color: var(--navy); margin-bottom: 8px; }
+    .legal-updated { font-weight: 700; color: #7A8794; font-size: 0.92rem; margin-bottom: 40px; }
+    .legal-section h2 { font-family: 'Nunito', sans-serif; font-size: 1.25rem; font-weight: 800; color: var(--navy); margin: 40px 0 14px; }
+    .legal-section p { color: #3C4A5A; font-weight: 600; font-size: 1rem; margin-bottom: 14px; }
+    .legal-section ul { margin: 0 0 14px 22px; }
+    .legal-section li { color: #3C4A5A; font-weight: 600; font-size: 1rem; line-height: 1.7; margin-bottom: 8px; }
+    .legal-section a { color: var(--teal); font-weight: 700; }
+    .legal-callout {
+      background: #fff; border-radius: var(--radius); padding: 24px 28px;
+      box-shadow: var(--shadow-sm); margin: 28px 0;
+    }
+    .legal-callout p:last-child { margin-bottom: 0; }
+
+    /* ===== FOOTER ===== */
+    footer { background: #102A43; color: rgba(255,255,255,0.55); padding: 48px 24px 36px; text-align: center; }
+    .footer-logo { font-family: 'Fredoka One', cursive; font-size: 1.8rem; color: var(--coral); margin-bottom: 8px; }
+    .footer-tagline { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.05em; color: rgba(255,255,255,0.4); margin-bottom: 28px; }
+    .footer-links { display: flex; gap: 28px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+    .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.88rem; font-weight: 600; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--teal); }
+    .footer-copy { font-size: 0.8rem; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 860px) {
+      nav { padding: 16px 24px; }
+    }
+    @media (max-width: 600px) {
+      section { padding: 72px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">
+        <img src="images/logo.png" alt="WiggleWoo Logo" onerror="this.style.display='none';this.parentElement.textContent='&#x1F41B;'" />
+      </div>
+      WiggleWoo
+    </a>
+    <a href="https://wigglewoo.app/#waitlist" class="nav-cta">Join Waitlist</a>
+  </nav>
+
+  <!-- ===== LEGAL CONTENT ===== -->
+  <section>
+    <div class="container legal-section">
+      <h1>Support</h1>
+      <div class="legal-updated">WiggleWoo's Word Quest &middot; for parents and teachers</div>
+
+      <p>WiggleWoo's Word Quest is a phonics and early-reading game for children ages 4&ndash;8. Children build and read short words, earn trophies, and explore Discovery Rooms with WiggleWoo.</p>
+
+      <div class="legal-callout">
+        <p><strong>Need help?</strong> Email us at <a href="mailto:support@wigglewoo.app">support@wigglewoo.app</a>. Tell us what happened and which device you're using (for example, iPhone 15 or Galaxy Tab), and we'll get back to you as soon as we can, usually within two business days.</p>
+      </div>
+
+      <h2>Where is my child's progress saved?</h2>
+      <p>Progress is saved only on the device your child plays on. There are no accounts, so progress doesn't move between devices. If you delete the app, its progress is deleted too.</p>
+
+      <h2>Does the app need the internet?</h2>
+      <p>No. Once it's installed, the game plays fully offline.</p>
+
+      <h2>I can't hear WiggleWoo.</h2>
+      <ul>
+        <li>Turn up the device volume using the side buttons.</li>
+        <li>Make sure no Bluetooth headphones or speakers are connected that you don't intend to use.</li>
+        <li>Close the app completely and open it again.</li>
+      </ul>
+
+      <h2>How do I see how my child is doing?</h2>
+      <p>On the quest map, tap <strong>For Parents</strong>, then hold the button for 3 seconds. This opens the Parent Dashboard, which shows words mastered, accuracy, streaks and practice suggestions. The hold step keeps young children from opening it by accident.</p>
+
+      <h2>Can I change how the game looks and sounds?</h2>
+      <p>Yes. In the Parent Dashboard you can turn background music on or off, switch to a dyslexia-friendly font, slow down letter sounds, turn on a color-blind safe mode, and choose whether Discovery Room facts are read aloud.</p>
+
+      <h2>How do I start over?</h2>
+      <p>In the Parent Dashboard, tap <strong>Reset All Data</strong>, then <strong>Yes, Reset</strong>. This erases all progress on that device and can't be undone. To show the opening tutorial again without erasing anything, tap <strong>Replay Tutorial</strong>.</p>
+
+      <h2>Why are some levels locked?</h2>
+      <p>New levels open as your child finishes earlier ones, so they always practice the sounds they need first.</p>
+
+      <h2>Privacy</h2>
+      <p>The app doesn't collect any personal information, show ads, or use tracking. Read our full <a href="privacy.html">Privacy Policy</a>.</p>
+
+      <h2>Contact</h2>
+      <p>Bottor Technologies Inc<br /><a href="mailto:support@wigglewoo.app">support@wigglewoo.app</a></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-logo">WiggleWoo</div>
+    <div class="footer-tagline">Learn. Wiggle. Read.</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="#">About</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="#">Terms of Use</a>
+      <a href="mailto:support@wigglewoo.app">Contact</a>
+    </div>
+    <div class="footer-copy">&copy; 2026 Bottor Technologies Inc. All rights reserved. Made with &#x2764;&#xFE0F; for little readers everywhere.</div>
+  </footer>
+</body>
+</html>
